@@ -51,3 +51,5 @@ require (
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 	mvdan.cc/sh/v3 v3.10.0 // indirect
 )
+
+replace github.com/v0lka/fl1nt => github.com/zabbius/fl1nt v0.0.0-20261204043750-8a8105981fc6
